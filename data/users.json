@@ -1,0 +1,9 @@
+[
+  {
+    "id": "1759207531381",
+    "email": "user@example.com",
+    "name": "User",
+    "passwordHash": "$2b$10$bxkOAhFUEQvV25sHPIdIHuhQvSlgkqD.R2i7boIEZIOb5SuqukYiG",
+    "createdAt": "2025-09-30T04:45:31.383Z"
+  }
+]
